@@ -19,7 +19,7 @@ A place where I document the AI security skills I am building, with write-ups yo
 |---|---|---|
 | [threat-models](threat-models/) | Threat models of LLM apps and agents (STRIDE and AI-specific threats), with diagrams | Planned |
 | [llm-attacks](llm-attacks/) | Prompt injection and jailbreak tests against practice apps, with findings and fixes | Planned |
-| [labs](labs/) | Write-ups of AI security labs I complete | In progress |
+| [labs](labs/) | Write-ups of AI security labs I complete | Planned |
 | [capstone](capstone/) | End-to-end assessment of an AI agent or RAG app | Planned |
 
 ## How each write-up is structured
@@ -32,7 +32,7 @@ A place where I document the AI security skills I am building, with write-ups yo
 
 ## Skills practiced
 
-Prompt injection and jailbreaks, agent and tool-use security, RAG and data leakage, threat modeling, AI red teaming basics, security risk communication, and Python scripting.
+None listed yet. This section will be updated as I study and practice each skill.
 
 ## Ethics
 
